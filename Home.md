@@ -10,7 +10,7 @@ If you appreciate the work put into this free package, please vote in support of
 
 # Group of Nodes
 
-DynaForge is divided in 10 groups, following how Forge divided the platform in different APIs
+DynaForge is divided in 10 groups of nodes, following how Forge divided the platform in different APIs
 
 [Authentication](https://github.com/EverseDevelopment/DynaForge/wiki/Authentication)<br/>
 [BIM360](https://github.com/EverseDevelopment/DynaForge/wiki/BIM360)<br/>
