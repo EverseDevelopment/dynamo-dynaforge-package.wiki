@@ -7,3 +7,7 @@
 <br/>
 
 If you appreciate the work put into this free package, please vote in support of it on Dynamo's package manager. 
+
+**Group of Nodes**<br/>
+
+[Authentication](https://github.com/EverseDevelopment/DynaForge/wiki/Authentication)
