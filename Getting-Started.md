@@ -17,3 +17,6 @@ Open Dynamo, you can use this package with any Dynamo instance (Standalone, Revi
 **5-Download DynamoFoge**<br/>
 ============================================================
 You can Download DynaForge by searching in the Package Manager
+
+[<img src='https://github.com/EverseDevelopment/DynaForge/blob/main/Assets/PackageManager.jpg' width='400' alt='PackageManager' />]
+
