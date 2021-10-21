@@ -8,7 +8,8 @@
 
 If you appreciate the work put into this free package, please vote in support of it on Dynamo's package manager. 
 
-<h3>Group of Nodes</h3><br/>
+# Group of Nodes
+
 DynaForge is divided in 10 groups, following how Forge divided the platform in different APIs
 
 [Authentication](https://github.com/EverseDevelopment/DynaForge/wiki/Authentication)<br/>
